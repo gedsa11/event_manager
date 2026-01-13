@@ -29,9 +29,23 @@ Crecimiento constante
 Reportes frecuentes
 
 5. Fuera de alcance
+  Frontend
+  Auth avanzada
+  Pagos
 
-Frontend
 
-Auth avanzada
+Modelos iniciales (concepto)
 
-Pagos
+Event
+  * id: PK
+  * name: string
+  * start_date: datetime
+  * is_active: bool
+  * created_at: datetime auto
+
+Registration
+  * id: PK
+  * event: FK → Event
+  * user: FK → User
+  * status: enum (pending, confirmed, cancelled)
+  * created_at: datetime auto
